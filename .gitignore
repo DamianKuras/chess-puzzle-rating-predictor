@@ -1,0 +1,10 @@
+data/raw
+experiments/*
+*__pycache__*
+/.vscode
+data/processed/*
+data/scalers/*
+/tb_logs/*
+/lightning_logs/
+
+/maia2_models
